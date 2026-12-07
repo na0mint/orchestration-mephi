@@ -1,0 +1,19 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: sentiment
+  namespace: monitoring
+  labels:
+    release: prometheus
+spec:
+  namespaceSelector:
+    matchNames: [sentiment]
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: sentiment
+      app.kubernetes.io/component: metrics
+  endpoints:
+    - port: metrics
+      path: /actuator/prometheus
+      interval: 15s
+      scrapeTimeout: 5s

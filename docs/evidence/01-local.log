@@ -1,0 +1,146 @@
+$ java -version
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+$ python3 model/train.py --check
+Training: 144 samples, 848 features
+Evaluation: 36 examples (synthetic holdout)
+actual / predicted  neutral  negative  positive
+neutral                   11         1         0
+negative                   0        11         1
+positive                   0         0        12
+Accuracy: 34/36 = 0.944
+Macro F1: 0.944
+$ mvn -B verify -Dsentiment.evidence=true (extra arguments: -o)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< ru.mephi:sentiment >-------------------------
+[INFO] Building sentiment 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sentiment ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ sentiment ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sentiment ---
+[INFO] Copying 0 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ sentiment ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[INFO] ~/IdeaProjects/orchestration-mephi/src/test/java/ru/mephi/sentiment/SentimentApiTest.java: ~/IdeaProjects/orchestration-mephi/src/test/java/ru/mephi/sentiment/SentimentApiTest.java uses or overrides a deprecated API.
+[INFO] ~/IdeaProjects/orchestration-mephi/src/test/java/ru/mephi/sentiment/SentimentApiTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ sentiment ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ru.mephi.sentiment.SentimentApiTest
+22:56:46.467 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ru.mephi.sentiment.SentimentApiTest]: SentimentApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:56:46.533 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ru.mephi.sentiment.SentimentApplication for test class ru.mephi.sentiment.SentimentApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-07T22:56:46.772+03:00  INFO 75329 --- [sentiment] [           main] ru.mephi.sentiment.SentimentApiTest      : Starting SentimentApiTest using Java 21.0.7 with PID 75329 (started by [local user] in ~/IdeaProjects/orchestration-mephi)
+2026-12-07T22:56:46.773+03:00  INFO 75329 --- [sentiment] [           main] ru.mephi.sentiment.SentimentApiTest      : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T22:56:47.550+03:00  INFO 75329 --- [sentiment] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-07T22:56:47.550+03:00  INFO 75329 --- [sentiment] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-07T22:56:47.555+03:00  INFO 75329 --- [sentiment] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-07T22:56:47.559+03:00  INFO 75329 --- [sentiment] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 8 ms
+2026-12-07T22:56:47.600+03:00  INFO 75329 --- [sentiment] [           main] ru.mephi.sentiment.SentimentApiTest      : Started SentimentApiTest in 0.999 seconds (process running for 1.458)
+MockMvc GET /actuator/prometheus -> HTTP 200
+sentiment_predictions_total{sentiment="negative"} 0.0
+sentiment_predictions_total{sentiment="neutral"} 0.0
+sentiment_predictions_total{sentiment="positive"} 1.0
+MockMvc GET /api/sentiment?text=hello -> HTTP 200 {"sentiment":"positive"}
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.370 s -- in ru.mephi.sentiment.SentimentApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ sentiment ---
+[INFO] 
+[INFO] --- dependency:3.9.0:copy-dependencies (runtime-libraries) @ sentiment ---
+[INFO] org.springframework.boot:spring-boot-starter-web:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-starter:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-autoconfigure:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-starter-logging:jar:3.5.14 already exists in destination.
+[INFO] ch.qos.logback:logback-classic:jar:1.5.32 already exists in destination.
+[INFO] ch.qos.logback:logback-core:jar:1.5.32 already exists in destination.
+[INFO] org.apache.logging.log4j:log4j-to-slf4j:jar:2.24.3 already exists in destination.
+[INFO] org.apache.logging.log4j:log4j-api:jar:2.24.3 already exists in destination.
+[INFO] org.slf4j:jul-to-slf4j:jar:2.0.17 already exists in destination.
+[INFO] jakarta.annotation:jakarta.annotation-api:jar:2.1.1 already exists in destination.
+[INFO] org.yaml:snakeyaml:jar:2.4 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-starter-json:jar:3.5.14 already exists in destination.
+[INFO] com.fasterxml.jackson.core:jackson-databind:jar:2.21.2 already exists in destination.
+[INFO] com.fasterxml.jackson.core:jackson-annotations:jar:2.21 already exists in destination.
+[INFO] com.fasterxml.jackson.core:jackson-core:jar:2.21.2 already exists in destination.
+[INFO] com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.21.2 already exists in destination.
+[INFO] com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.21.2 already exists in destination.
+[INFO] com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.21.2 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-starter-tomcat:jar:3.5.14 already exists in destination.
+[INFO] org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.54 already exists in destination.
+[INFO] org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.54 already exists in destination.
+[INFO] org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.54 already exists in destination.
+[INFO] org.springframework:spring-web:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-beans:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-webmvc:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-aop:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-context:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-expression:jar:6.2.18 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-starter-actuator:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-actuator-autoconfigure:jar:3.5.14 already exists in destination.
+[INFO] org.springframework.boot:spring-boot-actuator:jar:3.5.14 already exists in destination.
+[INFO] io.micrometer:micrometer-observation:jar:1.15.11 already exists in destination.
+[INFO] io.micrometer:micrometer-commons:jar:1.15.11 already exists in destination.
+[INFO] io.micrometer:micrometer-jakarta9:jar:1.15.11 already exists in destination.
+[INFO] io.micrometer:micrometer-registry-prometheus:jar:1.15.11 already exists in destination.
+[INFO] io.micrometer:micrometer-core:jar:1.15.11 already exists in destination.
+[INFO] org.hdrhistogram:HdrHistogram:jar:2.2.2 already exists in destination.
+[INFO] org.latencyutils:LatencyUtils:jar:2.0.3 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-core:jar:1.3.10 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-model:jar:1.3.10 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-config:jar:1.3.10 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-tracer-common:jar:1.3.10 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-exposition-formats:jar:1.3.10 already exists in destination.
+[INFO] io.prometheus:prometheus-metrics-exposition-textformats:jar:1.3.10 already exists in destination.
+[INFO] org.slf4j:slf4j-api:jar:2.0.17 already exists in destination.
+[INFO] org.springframework:spring-core:jar:6.2.18 already exists in destination.
+[INFO] org.springframework:spring-jcl:jar:6.2.18 already exists in destination.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.273 s
+[INFO] Finished at: 2026-12-07T22:56:48+03:00
+[INFO] ------------------------------------------------------------------------
+$ wc -c target/sentiment.jar
+   14850 target/sentiment.jar
+$ du -sh target/lib
+ 25M	target/lib
+$ kubectl kustomize k8s | extract resource kinds
+kind: Namespace
+kind: Service
+kind: Service
+kind: Deployment
+kind: HorizontalPodAutoscaler
+kind: Ingress
+$ kubectl kustomize monitoring | extract resource kinds
+kind: ConfigMap
+kind: ServiceMonitor

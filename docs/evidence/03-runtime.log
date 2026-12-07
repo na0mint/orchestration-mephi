@@ -1,0 +1,25 @@
+$ jlink --add-modules <the Dockerfile module list> --compress=zip-9 ...
+
+$ .local/runtime/bin/java -version
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode)
+
+$ du -sh .local/runtime target/lib
+ 52M	.local/runtime
+ 25M	target/lib
+
+$ .local/runtime/bin/java -jar target/sentiment.jar --spring.main.web-application-type=none --management.server.port=-1
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-07T22:57:28.261+03:00  INFO 75391 --- [sentiment] [           main] r.mephi.sentiment.SentimentApplication   : Starting SentimentApplication v1.0.0 using Java 21.0.7 with PID 75391 (~/IdeaProjects/orchestration-mephi/target/sentiment.jar started by [local user] in ~/IdeaProjects/orchestration-mephi)
+2026-12-07T22:57:28.262+03:00  INFO 75391 --- [sentiment] [           main] r.mephi.sentiment.SentimentApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T22:57:29.193+03:00  INFO 75391 --- [sentiment] [           main] r.mephi.sentiment.SentimentApplication   : Started SentimentApplication in 1.183 seconds (process running for 1.889)

@@ -1,0 +1,30 @@
+alertmanager:
+  enabled: false
+defaultRules:
+  create: false
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeProxy:
+  enabled: false
+grafana:
+  defaultDashboardsEnabled: false
+  sidecar:
+    dashboards:
+      enabled: true
+      searchNamespace: monitoring
+      label: grafana_dashboard
+      labelValue: "1"
+    datasources:
+      defaultDatasourceEnabled: true
+      uid: prometheus
+prometheus:
+  prometheusSpec:
+    retention: 1d
+    retentionSize: 1GB
+    serviceMonitorSelector:
+      matchLabels:
+        release: prometheus

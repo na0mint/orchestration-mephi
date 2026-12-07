@@ -1,0 +1,144 @@
+positive	hello
+positive	hello and welcome, happy to see you
+positive	i love this product
+positive	excellent quality and fast delivery
+positive	the support was helpful and friendly
+positive	i am very happy with the service
+positive	great experience, would recommend
+positive	this update works perfectly
+positive	the app is easy to use
+positive	fantastic performance and a beautiful design
+positive	good value for the price
+positive	everything is working well
+positive	i enjoyed using it
+positive	the team did an amazing job
+positive	quick, reliable and convenient
+positive	the results exceeded my expectations
+positive	what a pleasant surprise
+positive	the instructions were clear and useful
+positive	absolutely wonderful service
+positive	the interface is intuitive and responsive
+positive	this fixed my issue, thank you
+positive	i would buy it again
+positive	i am delighted by the improvement
+positive	a smooth and enjoyable experience
+positive	отличный сервис и быстрая доставка
+positive	мне очень понравился результат
+positive	приложение работает идеально
+positive	хорошее качество и приятный дизайн
+positive	спасибо за быструю помощь
+positive	удобный и понятный интерфейс
+positive	я доволен покупкой
+positive	прекрасная поддержка
+positive	всё прошло замечательно
+positive	с удовольствием рекомендую
+positive	команда отлично справилась
+positive	приятный сюрприз
+positive	работает стабильно и быстро
+positive	очень полезное обновление
+positive	удачная покупка за свою цену
+positive	лучший опыт использования
+positive	проблему быстро решили
+positive	хороший выбор
+positive	очень удобное приложение
+positive	прекрасное качество
+positive	обслуживание выше ожиданий
+positive	мне понравилась скорость
+positive	отличная работа, благодарю
+positive	сервис заслуживает похвалы
+negative	i hate this product
+negative	the delivery was late and the box was damaged
+negative	very poor quality, would not recommend
+negative	the support team was rude and unhelpful
+negative	i am disappointed with the service
+negative	terrible experience, a waste of money
+negative	this update broke the app
+negative	the app keeps crashing
+negative	awful performance and a confusing design
+negative	bad value for the price
+negative	nothing is working
+negative	i regret buying it
+negative	the team did a horrible job
+negative	slow, unreliable and difficult to use
+negative	the results were disappointing
+negative	the instructions were unclear and useless
+negative	absolutely awful service
+negative	the interface is confusing and slow
+negative	the issue is still unresolved
+negative	i want a refund
+negative	i waited too long for help
+negative	this is the worst experience
+negative	i lost my data after the update
+negative	the product failed again
+negative	ужасный сервис и долгая доставка
+negative	мне не понравился результат
+negative	приложение постоянно вылетает
+negative	плохое качество и неудобный дизайн
+negative	поддержка не помогла
+negative	неудобный и запутанный интерфейс
+negative	я разочарован покупкой
+negative	грубая поддержка
+negative	всё прошло ужасно
+negative	не рекомендую этот товар
+negative	команда плохо справилась
+negative	неприятный сюрприз
+negative	работает медленно и нестабильно
+negative	бесполезное обновление
+negative	пустая трата денег
+negative	худший опыт использования
+negative	проблему так и не решили
+negative	плохой выбор
+negative	приложение зависает при запуске
+negative	очень низкое качество
+negative	доставка опоздала на неделю
+negative	мне не понравилась скорость
+negative	ошибка повторилась снова
+negative	сервис подвёл и испортил впечатление
+neutral	the package arrived on tuesday
+neutral	the application is written in java
+neutral	the update was published yesterday
+neutral	the box contains a cable and a manual
+neutral	the item is available in two sizes
+neutral	the meeting starts at noon
+neutral	the service uses port 8080
+neutral	there are three files in the folder
+neutral	this is version two
+neutral	the screen measures six inches
+neutral	the price is listed on the website
+neutral	the team sent the report by email
+neutral	the device weighs one kilogram
+neutral	i placed an order this morning
+neutral	the status has changed to pending
+neutral	the color is blue
+neutral	the address appears on the invoice
+neutral	the store opens in the morning
+neutral	the model runs on the cpu
+neutral	the delivery window is between nine and twelve
+neutral	the configuration is saved in yaml
+neutral	the counter is displayed on the dashboard
+neutral	the train leaves from platform four
+neutral	the rack has two shelves
+neutral	посылку доставили во вторник
+neutral	приложение написано на языке java
+neutral	обновление опубликовали вчера
+neutral	в коробке есть кабель и инструкция
+neutral	товар доступен в двух размерах
+neutral	встреча начинается в полдень
+neutral	сервис использует порт 8080
+neutral	в папке находятся три файла
+neutral	это вторая версия
+neutral	экран имеет диагональ шесть дюймов
+neutral	цена указана на сайте
+neutral	команда отправила отчёт по почте
+neutral	устройство весит один килограмм
+neutral	заказ оформлен сегодня утром
+neutral	статус изменился на ожидание
+neutral	цвет товара синий
+neutral	адрес указан в счёте
+neutral	магазин открывается утром
+neutral	модель работает на процессоре
+neutral	интервал доставки с девяти до двенадцати
+neutral	конфигурация сохранена в файле yaml
+neutral	график отображается на панели
+neutral	поезд отправляется с четвёртой платформы
+neutral	на полке две коробки

@@ -1,0 +1,34 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: sentiment-load
+  namespace: sentiment
+spec:
+  activeDeadlineSeconds: 300
+  backoffLimit: 0
+  completions: 2
+  parallelism: 2
+  ttlSecondsAfterFinished: 1800
+  template:
+    spec:
+      automountServiceAccountToken: false
+      restartPolicy: Never
+      containers:
+        - name: load
+          image: python:3.12-slim-bookworm
+          command: ["python", "-B", "/load/load.py"]
+          resources:
+            requests:
+              cpu: 100m
+              memory: 48Mi
+            limits:
+              cpu: "1"
+              memory: 128Mi
+          volumeMounts:
+            - name: script
+              mountPath: /load
+              readOnly: true
+      volumes:
+        - name: script
+          configMap:
+            name: sentiment-load

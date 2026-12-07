@@ -1,0 +1,39 @@
+2026-12-07T19:57:21Z
+
+$ uname -sm
+Darwin arm64
+
+$ kubectl version --client
+Client Version: v1.32.2
+Kustomize Version: v5.5.0
+
+$ command -v minikube helm
+minikube/helm unavailable in PATH
+
+$ docker version
+Client:
+ Version:           28.0.4
+ API version:       1.48
+ Go version:        go1.23.7
+ Git commit:        b8034c0
+ Built:             Tue Mar 25 15:06:09 2025
+ OS/Arch:           darwin/arm64
+ Context:           desktop-linux
+Cannot connect to the Docker daemon at unix://~/.docker/run/docker.sock. Is the docker daemon running?
+
+$ curl -I https://storage.googleapis.com/minikube/releases/latest/minikube-darwin-arm64
+curl: (6) Could not resolve host: storage.googleapis.com
+
+$ python3 -c "<bind 127.0.0.1 to a free port>"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+PermissionError: [Errno 1] Operation not permitted
+
+$ git status --short
+fatal: not a git repository (or any of the parent directories): .git
+
+$ docker desktop start --timeout 20
+Docker Desktop CLI could not open its host log: operation not permitted.
+Daemon socket remained unavailable (docker version).
+
+Browser lab attempt: the browser access host was unavailable.

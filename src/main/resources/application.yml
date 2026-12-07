@@ -1,0 +1,29 @@
+server:
+  port: 8080
+  shutdown: graceful
+  max-http-request-header-size: 32KB
+spring:
+  application:
+    name: sentiment
+  lifecycle:
+    timeout-per-shutdown-phase: 15s
+management:
+  server:
+    port: 8081
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+  metrics:
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+      minimum-expected-value:
+        http.server.requests: 1ms
+      maximum-expected-value:
+        http.server.requests: 2s

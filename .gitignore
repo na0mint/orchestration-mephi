@@ -1,0 +1,6 @@
+.idea/
+target/
+.local/
+.DS_Store
+__pycache__/
+output/*.bundle
